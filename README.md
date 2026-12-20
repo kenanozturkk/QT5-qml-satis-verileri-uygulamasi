@@ -19,11 +19,15 @@ Qt Creator IDE (önerilen)
 
 Projeyi klonlayın:
 
-bashCopygit clone https://github.com/kenanozt1/QT5-qml-satis-verileri-uygulamasi.git
+```bash
+git clone https://github.com/kenanozturkk/QT5-qml-satis-verileri-uygulamasi.git
+```
 
 Proje dizinine gidin:
 
-bashCopycd QT5-qml-satis-verileri-uygulamasi
+```bash
+cd QT5-qml-satis-verileri-uygulamasi
+```
 
 Qt Creator'da projeyi açın:
 
