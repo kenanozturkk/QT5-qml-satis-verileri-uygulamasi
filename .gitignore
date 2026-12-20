@@ -1,0 +1,7 @@
+*.pro.user
+*.csproj.user
+bin/
+obj/
+.vs/
+build/
+build-*/
